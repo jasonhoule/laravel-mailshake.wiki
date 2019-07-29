@@ -1,5 +1,3 @@
-# Laravel Mailshake
-
 A Laravel package for working with the [Mailshake](http://mailshake.com) API. Create campaigns, add recipients, pause/resume, and track activity.
 
 ## Documentation
