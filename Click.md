@@ -12,8 +12,8 @@ The timestamp when the click occurred.
 ###### isDuplicate
 True if the recipient has clicked the link more than once.
 ###### recipient
-A [Recipient](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/model/Recipient) object.
+A [Recipient](https://github.com/jasonhoule/laravel-mailshake/wiki/Recipient) object.
 ###### campaign
-A [Campaign](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/model/Campaign) object.
+A [Campaign](https://github.com/jasonhoule/laravel-mailshake/wiki/Campaign) object.
 ###### parent
-A [SentMessage](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/model/SentMessage) object.
+A [SentMessage](https://github.com/jasonhoule/laravel-mailshake/wiki/SentMessage) object.

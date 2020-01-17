@@ -26,15 +26,15 @@ clicks(int $campaignID = null, bool $excludeDuplicates, bool $matchUrl = null, s
 | perPage | 100 | No | The number of results to get per request. Max 100.|
 
 #### Return Values
-Returns a collection of [Click](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/model/Click) objects.
+Returns a collection of [Click](https://github.com/jasonhoule/laravel-mailshake/wiki/Click) objects.
 
 #### Exceptions
 Possible exceptions thrown.
 
-**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/exceptions/InternalError)** -
+**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/InternalError)** -
 Thrown when Mailshake returns a 500 error.
 
-**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/exception/NotFound)** - 
+**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/NotFound)** - 
 Thrown when Mailshake returns a 404.
 
 <a name="created-leads"></a>
@@ -54,15 +54,15 @@ createdLeads(int $campaignID = null, string $recipientEmailAddress = null, strin
 | nextToken | | No | Fetches the next page from a previous request. |
 
 #### Return Values
-Returns a collection of [Lead](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/model/Lead) objects.
+Returns a collection of [Lead](https://github.com/jasonhoule/laravel-mailshake/wiki/Lead) objects.
 
 #### Exceptions
 Possible exceptions thrown.
 
-**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/exceptions/InternalError)** -
+**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/InternalError)** -
 Thrown when Mailshake returns a 500 error.
 
-**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/exception/NotFound)** - 
+**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/NotFound)** - 
 Thrown when Mailshake returns a 404.
 
 <a name="lead-status-changes"></a>
@@ -84,15 +84,15 @@ leadStatusChanges(int $campaignID = null, string $recipientEmailAddress = null, 
 | perPage | 100 | No | How many results to get at once, up to 100.
 
 #### Return Value
-Returns a collection of [Lead](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/model/Lead) objects.
+Returns a collection of [Lead](https://github.com/jasonhoule/laravel-mailshake/wiki/Lead) objects.
 
 #### Exceptions
 Possible exceptions thrown.
 
-**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/exceptions/InternalError)** -
+**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/InternalError)** -
 Thrown when Mailshake returns a 500 error.
 
-**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/exception/NotFound)** - 
+**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/NotFound)** - 
 Thrown when Mailshake returns a 404.
 
 <a name="opens"></a>
@@ -113,15 +113,15 @@ opens(int $campaignID = null, int $campaignMessageID = null, bool $excludeDuplic
 | perPage | 100 | No | How many results to get at once, up to 100. |
 
 #### Return Value
-Returns a collection of [Open](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/model/Open) objects.
+Returns a collection of [Open](https://github.com/jasonhoule/laravel-mailshake/wiki/Open) objects.
 
 #### Exceptions
 Possible exceptions thrown.
 
-**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/exceptions/InternalError)** -
+**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/InternalError)** -
 Thrown when Mailshake returns a 500 error.
 
-**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/exception/NotFound)** - 
+**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/NotFound)** - 
 Thrown when Mailshake returns a 404.
 
 <a name="replies"></a>
@@ -142,15 +142,15 @@ replies(string $replyType = null, int $campaignID = null, string $recipientEmail
 | perPage | 100 | No | How many results to get at once, up to 100. |
 
 #### Return Values
-Returns a collection of [Reply](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/model/Reply) objects.
+Returns a collection of [Reply](https://github.com/jasonhoule/laravel-mailshake/wiki/Reply) objects.
 
 #### Exceptions
 Possible exceptions thrown.
 
-**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/exceptions/InternalError)** -
+**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/InternalError)** -
 Thrown when Mailshake returns a 500 error.
 
-**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/exception/NotFound)** - 
+**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/NotFound)** - 
 Thrown when Mailshake returns a 404.
 
 <a name="sent"></a>
@@ -174,13 +174,13 @@ sent(string $messageType = null, string $campaignMessageType = null, int $campai
 | perPage | 100 | No | How many results to get at once, up to 100. |
 
 #### Return Value
-Returns a collection of [Sent](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/model/Sent) objects.
+Returns a collection of [Sent](https://github.com/jasonhoule/laravel-mailshake/wiki/Sent) objects.
 
 #### Exceptions
 Possible exceptions thrown.
 
-**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/exceptions/InternalError)** -
+**[InternalError](https://github.com/jasonhoule/laravel-mailshake/wiki/InternalError)** -
 Thrown when Mailshake returns a 500 error.
 
-**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/exception/NotFound)** - 
+**[NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/NotFound)** - 
 Thrown when Mailshake returns a 404.
