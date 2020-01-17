@@ -9,7 +9,7 @@
 ### Clicks
 Obtains the most recent links that have been clicked.
 ```php
-clicks(int $campaignID = null, bool $excludeDuplicates, bool $matchUrl = null, string $recipientEmailAddress, string $nextToken, int $perPage = 100) : Collection
+Activity::clicks(int $campaignID = null, bool $excludeDuplicates, bool $matchUrl = null, string $recipientEmailAddress, string $nextToken, int $perPage = 100) : Collection
 ```
 #### Parameters
 | Parameter | Default | Required | Description |
@@ -39,7 +39,7 @@ Obtains the most recently created leads. Usually leads are automatically created
 the rules you've set up in the lead catcher, but Mailshake users can also manually turn 
 recipients into leads.
 ```php
-createdLeads(int $campaignID = null, string $recipientEmailAddress = null, string $assignedToEmailAddress = null, string $nextToken = null, int $perPage = 100) : Collection
+Activity::createdLeads(int $campaignID = null, string $recipientEmailAddress = null, string $assignedToEmailAddress = null, string $nextToken = null, int $perPage = 100) : Collection
 ```
 #### Parameters
 | Parameter | Default | Required | Description |
@@ -67,7 +67,7 @@ Obtains the most recently updated leads. A lead can be closed, ignored, opened, 
 reopened. A reopened lead has open as its status, it's just that at one point that 
 lead had been ignored or closed.
 ```php
-leadStatusChanges(int $campaignID = null, string $recipientEmailAddress = null, string $assignedToEmailAddress = null, string $nextToken = null, int $perPage = 100) : Collection 
+Activity::leadStatusChanges(int $campaignID = null, string $recipientEmailAddress = null, string $assignedToEmailAddress = null, string $nextToken = null, int $perPage = 100) : Collection 
 ```
 
 #### Parameters
@@ -95,7 +95,7 @@ Thrown when Mailshake returns a 404.
 ### Opens
 Obtains the most recent emails opened.
 ```php
-opens(int $campaignID = null, int $campaignMessageID = null, bool $excludeDuplicates = false, string $recipientEmailAddress = null, string $nextToken, int $perPage = 100) : Collection
+Activity::opens(int $campaignID = null, int $campaignMessageID = null, bool $excludeDuplicates = false, string $recipientEmailAddress = null, string $nextToken, int $perPage = 100) : Collection
 ```
 
 #### Parameters
@@ -125,7 +125,7 @@ Thrown when Mailshake returns a 404.
 Obtains the most recent replies to your sent emails. Pay special attention to replyType 
 because you can use this endpoint to look at bounces, out-of-office replies, etc.
 ```php
-replies(string $replyType = null, int $campaignID = null, string $recipientEmailAddress = null, string $nextToken, int $perPage = 100) : Collection
+Activity::replies(string $replyType = null, int $campaignID = null, string $recipientEmailAddress = null, string $nextToken, int $perPage = 100) : Collection
 ```
 
 #### Parameters
@@ -155,7 +155,7 @@ Obtains the most recent emails you have sent. In most cases you'll want to look 
 campaign-based emails, but this endpoint also lets you get one-off replies you've 
 sent within Mailshake via Lead Catcher.
 ```php
-sent(string $messageType = null, string $campaignMessageType = null, int $campaignID = null, int $campaignMessageID = null, string $recipientEmailAdress = null, string $nextToken, int $perPage = 100) : Collection
+Activity::sent(string $messageType = null, string $campaignMessageType = null, int $campaignID = null, int $campaignMessageID = null, string $recipientEmailAdress = null, string $nextToken, int $perPage = 100) : Collection
 ```
 
 #### Parameters

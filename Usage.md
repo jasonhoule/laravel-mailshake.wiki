@@ -7,7 +7,7 @@ Each type in the Mailshake API has it's own class which can be used to send requ
 * [Activity](https://github.com/jasonhoule/laravel-mailshake/wiki/Activity)
 * [Campaign](https://github.com/jasonhoule/laravel-mailshake/wiki/Campaign)
 * [Leads](https://github.com/jasonhoule/laravel-mailshake/wiki/Leads)
-* Mailshake
+* [Mailshake](https://github.com/jasonhoule/laravel-mailshake/wiki/Mailshake)
 * Push 
 * Recipients
 * Senders

@@ -10,7 +10,7 @@
 Marks a lead as "Won" (or "Lost" if you send in that status). The alternative to these 
 states is "Ignored" which means that the lead wasn't worth pursuing.
 ```php
-close(int $campaignID = null, string $emailAddress = null, int $recipientID = null, int $leadID = null, string $status = null) : bool
+Leads::close(int $campaignID = null, string $emailAddress = null, int $recipientID = null, int $leadID = null, string $status = null) : bool
 ```
 
 #### Parameters
@@ -40,7 +40,7 @@ Creates one or more leads from recipients of a campaign. You can either pass in 
 recipients or if it's easier, you can pass their email address instead. If a recipient was 
 already a lead and was won, this will reopen them as a lead. 
 ```php
-create(int $campaignID = null, array $emailAddresses = null, int $recipientIDs
+Leads::create(int $campaignID = null, array $emailAddresses = null, int $recipientIDs
 ```
 
 #### Parameters
@@ -67,7 +67,7 @@ Thrown when Mailshake returns a 404.
 Gets a single lead. A [NotFound](https://github.com/jasonhoule/laravel-mailshake/wiki/NotFound) 
 exception will be thrown if the lead could not be found.
 ```php
-get(int $leadID = null, int $recipientID = null, int $campaignID = null, string $emailAddress = null) : Lead
+Leads::get(int $leadID = null, int $recipientID = null, int $campaignID = null, string $emailAddress = null) : Lead
 ```
 
 #### Parameters
@@ -97,7 +97,7 @@ Marks a lead as "ignored" which means the lead was not worth pursuing. Use
 [Close](#close) and pass lost as the status to indicate you worked on this lead but 
 it didn't pan out.
 ```php
-ignore(int $campaignID = null, string $emailAddress = null, int $recipientID = null, int $leadID = null ) : LeadStatus
+Leads::ignore(int $campaignID = null, string $emailAddress = null, int $recipientID = null, int $leadID = null ) : LeadStatus
 ```
 
 #### Parameters
@@ -125,7 +125,7 @@ Thrown when Mailshake returns a 404.
 Lists your leads. You can use this to search leads, filter by status, or find leads 
 assigned to a member of the team.
 ```php
-list(int $campaignID = null, string $status = null, string $assignedToEmailAddress = null, string $search = null, string $nextToken = null, int $perPage = 100) : Collection
+Leads::list(int $campaignID = null, string $status = null, string $assignedToEmailAddress = null, string $search = null, string $nextToken = null, int $perPage = 100) : Collection
 ```
 
 #### Parameters
@@ -154,7 +154,7 @@ Thrown when Mailshake returns a 404.
 ### Reopen
 Takes a closed or ignored lead and makes it open again and available for review.
 ```php
-reopen(int $campaignID = null, string $emailAddress = null, int $recipientID = null, int $leadID = null) : LeadStatus
+Leads::reopen(int $campaignID = null, string $emailAddress = null, int $recipientID = null, int $leadID = null) : LeadStatus
 ```
 
 ##### Parameters
