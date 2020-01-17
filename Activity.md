@@ -1,7 +1,3 @@
-# Using Laravel Mailshake
-
-## Activity
-
 * [Clicks](#clicks)
 * [Created Leads](#created-leads)
 * [Lead Status Changes](#lead-status-changes)
@@ -25,7 +21,7 @@ clicks(int $campaignID = null, bool $excludeDuplicates, bool $matchUrl = null, s
 | nextToken | | No | The token used for fetching the next page from a previous request. |
 | perPage | 100 | No | The number of results to get per request. Max 100.|
 
-#### Return Values
+#### Return Value
 Returns a collection of [Click](https://github.com/jasonhoule/laravel-mailshake/wiki/Click) objects.
 
 #### Exceptions
