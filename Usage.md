@@ -4,7 +4,7 @@ There are two different ways to interact with the Mailshake API. You may instant
 
 Each type in the Mailshake API has it's own class which can be used to send requests. These include:
 
-* Activity
+* [Activity](https://github.com/jasonhoule/laravel-mailshake/wiki/usage/facade/Activity)
 * Campaign
 * Leads
 * Mailshake
