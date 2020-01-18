@@ -10,8 +10,8 @@ Each type in the Mailshake API has it's own class which can be used to send requ
 * [Mailshake](https://github.com/jasonhoule/laravel-mailshake/wiki/Mailshake)
 * [Push](https://github.com/jasonhoule/laravel-mailshake/wiki/Push) 
 * [Recipients](https://github.com/jasonhoule/laravel-mailshake/wiki/Recipients)
-* Senders
-* Team
+* [Senders](https://github.com/jasonhoule/laravel-mailshake/wiki/Senders)
+* [Team](https://github.com/jasonhoule/laravel-mailshake/wiki/Team)
 
 ## Using the facades
 

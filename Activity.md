@@ -170,7 +170,7 @@ Activity::sent(string $messageType = null, string $campaignMessageType = null, i
 | perPage | 100 | No | How many results to get at once, up to 100. |
 
 #### Return Value
-Returns a collection of [Sent](https://github.com/jasonhoule/laravel-mailshake/wiki/Sent) objects.
+Returns a Collection containing the nextToken and a  Collection of [SentMessage](https://github.com/jasonhoule/laravel-mailshake/wiki/SentMessage) objects.
 
 #### Exceptions
 Possible exceptions thrown.
